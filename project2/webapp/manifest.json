@@ -1,0 +1,123 @@
+{
+  "_version": "1.82.0",
+  "sap.app": {
+    "id": "com.varun.project2.project2",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.4",
+      "toolsId": "3aed5221-2c7d-4498-81c5-d7c93b2a27d5"
+    }
+  },
+
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+
+  "sap.ui5": {
+    "flexEnabled": false,
+
+    "dependencies": {
+      "minUI5Version": "1.145.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.varun.project2.project2.i18n.i18n"
+        }
+      }
+    },
+
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "com.varun.project2.project2.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "clearControlAggregation": true,
+        "transition": "slide",
+        "async": true
+      },
+
+      "routes": [
+        {
+          "pattern": "",
+          "name": "Main",
+          "target": "Main"
+        },
+        {
+          "pattern": "hr",
+          "name": "HR",
+          "target": "HR"
+        },
+        {
+          "pattern": "admin",
+          "name": "Admin",
+          "target": "Admin"
+        },
+        {
+          "pattern": "employee",
+          "name": "Employee",
+          "target": "Employee"
+        }
+      ],
+
+      "targets": {
+        "Main": {
+          "viewName": "Main",
+          "viewId": "Main"
+        },
+        "HR": {
+          "viewName": "HR",
+          "viewId": "HR"
+        },
+        "Admin": {
+          "viewName": "Admin",
+          "viewId": "Admin"
+        },
+        "Employee": {
+          "viewName": "Employee",
+          "viewId": "Employee"
+        }
+      }
+    },
+
+    "rootView": {
+      "viewName": "com.varun.project2.project2.view.App",
+      "type": "XML",
+      "id": "app",
+      "async": true
+    }
+  }
+}

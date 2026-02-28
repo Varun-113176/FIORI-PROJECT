@@ -1,0 +1,52 @@
+<mvc:View
+    controllerName="com.varun.project2.project2.controller.Admin"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="adminLoginPage"
+        title="Admin Login">
+
+        <content>
+            <VBox
+                alignItems="Center"
+                justifyContent="Center"
+                height="100%"
+                class="sapUiLargeMargin">
+
+                <!-- Login Card -->
+                <VBox
+                    width="320px"
+                    class="loginBox">
+
+                    <!-- Admin Email -->
+                    <Input
+                        id="adminEmail"
+                        placeholder="Admin Email"
+                        type="Email"
+                        width="100%"
+                        required="true" />
+
+                    <!-- Password -->
+                    <Input
+                        id="adminPassword"
+                        placeholder="Password"
+                        type="Password"
+                        width="100%"
+                        required="true"
+                        class="sapUiSmallMarginTop" />
+
+                    <!-- Login Button -->
+                    <Button
+                        text="Login"
+                        type="Emphasized"
+                        width="100%"
+                        class="sapUiMediumMarginTop"
+                        press="onAdminLogin" />
+
+                </VBox>
+            </VBox>
+        </content>
+
+    </Page>
+</mvc:View>

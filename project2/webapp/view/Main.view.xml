@@ -1,0 +1,40 @@
+<mvc:View
+    controllerName="com.varun.project2.project2.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="mainSelectionPage"
+        title="Select Login Type">
+
+        <content>
+            <VBox id="_IDGenVBox"
+                alignItems="Center"
+                justifyContent="Center"
+                height="100%"
+                class="sapUiLargeMargin">
+
+                <Title id="_IDGenTitle1"
+                    text="Welcome"
+                    level="H2"
+                    class="sapUiMediumMarginBottom" />
+
+                <!-- HR Button -->
+                <Button id="_IDGenButton1"
+                    text="HR"
+                    width="220px"
+                    type="Emphasized"
+                    press="onHRLogin" />
+
+                <!-- Admin Button -->
+                <Button id="_IDGenButton3"
+                    text="Admin"
+                    width="220px"
+                    class="sapUiMediumMarginTop"
+                    press="onAdminLogin" />
+
+            </VBox>
+        </content>
+
+    </Page>
+</mvc:View>

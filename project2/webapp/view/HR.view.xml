@@ -1,0 +1,85 @@
+<mvc:View
+    controllerName="com.varun.project2.project2.controller.HR"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="pageLogin"
+        title="HR Login Page"
+        class="loginPage">
+
+        <content>
+            <VBox
+                id="loginOuterBox"
+                class="loginOuterBox"
+                alignItems="Center"
+                justifyContent="Center">
+
+                <!-- Login Card -->
+                <VBox
+                    id="loginBox"
+                    class="loginBox"
+                    width="320px">
+
+                    <!-- Email -->
+                    <Input
+                        id="emailInput"
+                        placeholder="Email"
+                        type="Email"
+                        width="100%"
+                        required="true"
+                        value="{login>/email}"
+                        valueStateText="Please enter a valid email" />
+
+                    <!-- Password -->
+                    <Input
+                        id="passwordInput"
+                        placeholder="Password"
+                        type="Password"
+                        width="100%"
+                        required="true"
+                        class="sapUiSmallMarginTop"
+                        value="{login>/password}"
+                        valueStateText="Password is required" />
+
+                    <!-- Password Hint (FIXED &amp;) -->
+                    <Text
+                        id="passwordHint"
+                        text="Password must contain 1 uppercase, 1 lowercase, 1 number &amp; 1 special character"
+                        wrapping="true"
+                        class="sapUiTinyMarginTop sapUiSmallMarginBottom" />
+
+                    <!-- Forget Password -->
+                    <HBox
+                        id="forgotBox"
+                        justifyContent="End"
+                        class="sapUiTinyMarginTop">
+                        <Link
+                            id="forgotLink"
+                            text="Forget Password?"
+                            press="onForgetPassword" />
+                    </HBox>
+
+                    <!-- Sign In -->
+                    <Button
+                        id="signInButton"
+                        text="Sign In"
+                        type="Emphasized"
+                        width="100%"
+                        class="sapUiMediumMarginTop"
+                        press="onSignIn" />
+
+                    <!-- Register -->
+                    <Button
+                        id="registerButton"
+                        text="Register"
+                        width="100%"
+                        class="sapUiSmallMarginTop"
+                        press="onRegister" />
+
+                </VBox>
+            </VBox>
+        </content>
+
+    </Page>
+</mvc:View>
